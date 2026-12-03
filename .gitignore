@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+christmas_tree.html
+.DS_Store
+Thumbs.db
